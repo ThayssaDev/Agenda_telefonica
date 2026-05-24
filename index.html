@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Telefônica</title>
+    <link rel="stylesheet" href="./main.css"> <!-- importa o CSS -->
+</head>
+
+<body>
+
+    <!-- cabeçalho com logo e título -->
+    <header>
+        <img src="./logo-agenda.png" alt="logo de agenda telefônica"/>
+        <h1>Agenda Telefônica</h1>
+    </header>
+
+    <!-- container que envolve os dois cards lado a lado -->
+    <div class="container">
+
+        <!-- card da esquerda: cadastrar novo contato -->
+        <div class="adiciona-contato">
+            <h2>Novo Contato</h2>
+            <h3>Adicione à sua agenda</h3>
+            <form id="form-adiciona">
+                <label for="name">Nome</label>
+                <input type="text" id="name" placeholder="Ex: Theo Santos" required>
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" placeholder="(11) 99999-9999" maxlength="15" required>
+                <button type="submit">Cadastrar</button>
+            </form>
+        </div>
+
+        <!-- card da direita: lista de contatos -->
+        <div class="lista-contatos">
+
+            <!-- linha com título e campo de busca -->
+            <div id="form-pesquisa">
+                <h2>Contatos</h2>
+                <input type="text" id="search" placeholder="Buscar...">
+            </div>
+
+            <!-- tabela de contatos -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Telefone</th>
+                    </tr>
+                </thead>
+                <tbody id="contacts-list">
+                    <!-- linhas inseridas pelo JavaScript -->
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="./main.js"></script> <!-- importa o JavaScript -->
+</body>
+</html>
